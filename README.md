@@ -1,0 +1,1 @@
+Making an audio visualizer for advent day 8! It uses HTML and javascript to create a website that allows users to input a song, and then a visualizer will be created for the song. It's very colorful and the visualizer itself is pretty big so users can see everything in large scale. I will be customizing this more soon!
