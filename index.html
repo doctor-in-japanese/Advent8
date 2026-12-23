@@ -5,9 +5,11 @@
         <title>Audio Visualizer</title>
     </head>
     <body>
-        <input type="file" id="file" accept="audio/*">
-        <audio id="audio" controls></audio>
-        <canvas id="canvas" width="1200" height="800"></canvas>
+        <div class="controls-bar">
+            <input type="file" id="file" accept="audio/*">
+            <audio id="audio" controls></audio>
+        </div>
+            <canvas id="canvas" width="1200" height="800"></canvas>
 
         <script>
             const file = document.getElementById("file");
